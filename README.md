@@ -19,7 +19,7 @@ configuration for RabbitMQ.
 | --- | --- |
 | Service name | `rabbitmq` |
 | Type | Application service |
-| Versions | `4.3` by default; also available: `4.2` |
+| Versions | `4.4` by default; also available: `4.3`, `4.2` |
 | Workloads | `main` (StatefulSet), primary; fixed-size |
 | Containers | `rabbitmq` using `wodby/rabbitmq` |
 | Endpoints | `rabbitmq`: TCP 5672, HTTP 15672 (main), HTTP 15692 |
