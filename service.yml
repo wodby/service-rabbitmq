@@ -6,14 +6,18 @@ guidance: GUIDANCE.md
 scalable: false
 
 options:
-- version: '4.3'
-  tag: 4.3-r4
-  digest: sha256:2aae5370c2aa1428ee404635ffeedb0dfe2172054a71bf6fbdfe35f05257f9d9
+- version: '4.4'
+  tag: 4.4-r5
+  digest: sha256:6b62043aaea93829673c3eb2e637a64f64de52ed9841e1166e1967d77e85d187
   default: true
+  eol: '2027-07-31T00:00:00+00:00'
+- version: '4.3'
+  tag: 4.3-r5
+  digest: sha256:6f4906d3806bce0bcdb835e3e525daa231706ea32769c2f4e306d03d57ec37df
   eol: '2027-01-31T00:00:00+00:00'
 - version: '4.2'
-  tag: 4.2-r4
-  digest: sha256:b6a7b4e0f5dac6e49dea664102f798bdb092067cacd267ea9570387e73289e80
+  tag: 4.2-r5
+  digest: sha256:708d082e297bc353016b9389f0605fd6c3a0bf4c5b1228454bc943a035a6a2cf
   eol: '2026-07-31T00:00:00+00:00'
 endpoints:
 - name: rabbitmq
