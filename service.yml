@@ -7,17 +7,17 @@ scalable: false
 
 options:
 - version: '4.4'
-  tag: 4.4-r5
-  digest: sha256:6b62043aaea93829673c3eb2e637a64f64de52ed9841e1166e1967d77e85d187
+  tag: 4.4-r6
+  digest: sha256:513db8f5da6d55facd04c1572b5a5dd38dbeec46c804682aaa00c5b27c393626
   default: true
   eol: '2027-07-31T00:00:00+00:00'
 - version: '4.3'
-  tag: 4.3-r5
-  digest: sha256:6f4906d3806bce0bcdb835e3e525daa231706ea32769c2f4e306d03d57ec37df
+  tag: 4.3-r6
+  digest: sha256:fd4294c9ca44f707f651bef3b17018f30b14686d21ca4b32a6cace25124a0d83
   eol: '2027-01-31T00:00:00+00:00'
 - version: '4.2'
-  tag: 4.2-r5
-  digest: sha256:708d082e297bc353016b9389f0605fd6c3a0bf4c5b1228454bc943a035a6a2cf
+  tag: 4.2-r6
+  digest: sha256:81067208706cb98d0a372c784025f8686dd62b81e0b24cf7accfcb21e9376b45
   eol: '2026-07-31T00:00:00+00:00'
 endpoints:
 - name: rabbitmq
